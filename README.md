@@ -553,6 +553,7 @@ OpenClaw is an open-source personal AI assistant/agent that can run locally and 
 <p align="center">
   <img src="https://images.unsplash.com/photo-1707995548052-cfca47bfb6db?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width="420"/>
 </p>
+- **[OpenClaw Course](https://openclawapp.netlify.app/course/)** — Comprehensive 10-module course teaching entrepreneurs to install, configure, and use OpenClaw for business automation (£97)
 
 - **[openclaw/openclaw](https://github.com/openclaw/openclaw)** — Main project repo
 - **[ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw)** – Lightweight autonomous agent framework focused on fast local execution and minimal overhead.
